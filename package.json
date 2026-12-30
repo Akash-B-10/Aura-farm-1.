@@ -1,0 +1,12 @@
+{
+  "name": "jack-aura-short",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "render": "node render.js --script script.json --out out/frames"
+  },
+  "dependencies": {
+    "playwright": "^1.48.0",
+    "three": "^0.169.0"
+  }
+}
