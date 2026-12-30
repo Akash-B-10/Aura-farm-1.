@@ -1,0 +1,19 @@
+{
+  "title": "In This Town, You Never Laugh at a Soul-Less Man",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "duration_sec": 68,
+  "music": {
+    "file": "audio/bg_music.mp3",
+    "volume": 0.30,
+    "drop_at_sec": 39.0
+  },
+  "sfx_volume": 0.50,
+  "hero": {
+    "name": "Jack",
+    "outfit": "roman_emperor_crimson_charcoal",
+    "crown": "gold_laurel",
+    "prop": "hotdog_left_hand"
+  }
+}
